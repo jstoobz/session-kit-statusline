@@ -1,0 +1,21 @@
+# --- Operator-private working dirs ---
+.stoobz/
+.claude/
+
+# --- Local dev artifacts ---
+*.tmp
+*.lock
+*.bak
+
+# --- Editor / OS junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# --- Build / test artifacts (if/when they appear) ---
+coverage/
+.coverage
+node_modules/
